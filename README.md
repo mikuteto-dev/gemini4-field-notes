@@ -32,7 +32,7 @@ Gemini 4 には **Neon・Carbon・Hydrogen** の 3 系統があり、それぞ�
 | 企画・型破りな発想 | `neon-medium` / `high` | [`gemini-invert`](./agents/gemini-invert/agent.md) | 空プロンプトのまま投げること（ありがちな定番案に落ち着く） |
 | 小説・SCP・文章創作 | `neon-medium` → `carbon-medium` | [`gemini-writer`](./agents/gemini-writer/agent.md) で初稿 → [`gemini-scalpel`](./agents/gemini-scalpel/agent.md) で推敲 | `neon-high` で書くこと（考えすぎて作り物っぽくなる） |
 
-> **補足**：名前に `orchestrator` がつくモデル群は、単純な計算や雑談でも数千トークン以上を思考に消費して極端に重くなるため、普段使いには向きません。また、CLI では `gemini-4-neon-medium` のように Effort を含むモデル名と `--effort` オプションを同時に指定するとエラーになります。
+> **補足**：名前に `orchestrator` がつくモデル群は、単純な計算や雑談でも数千トークン以上を思考に消費して極端に重くなるため、普段使いには向きません。
 
 ---
 

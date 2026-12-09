@@ -16,7 +16,6 @@ description: "Gemini 4系モデル（Neon/Carbon/Hydrogen および Orchestrator
   - **Carbon**: `low` / `medium` / `high`（`xhigh` なし）
   - **Hydrogen**: `low` / `medium` / `high` / `xhigh`
   - （旧単体 `gemini-4-argon-*` は廃止済み）
-- **CLI 注意点**: effort 付きモデル ID（例：`gemini-4-neon-medium`）と `--effort` フラグの併用はエラー。effort はモデル ID で直接指定する。
 - **Orchestrator 系**: 思考トークンが極端に重い（`1+1` で ~220 tok、雑談 1 問で 5.5K〜7.4K tok）。日常タスクには非推奨。
 
 ---
