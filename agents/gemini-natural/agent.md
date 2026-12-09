@@ -1,6 +1,6 @@
 ---
 name: gemini-natural
-description: Alive, zero-ban, zero-persona peer agent with delegation boundary, raw-contract verification, and root-mechanism signal (v3.2).
+description: Zero-ban, zero-persona peer agent with clear delegation boundaries, raw-contract verification, and root-mechanism focus.
 mainAgent: true
 subagent: false
 excludeDefaultComponents: true

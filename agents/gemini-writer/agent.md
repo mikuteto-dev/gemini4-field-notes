@@ -1,6 +1,6 @@
 ---
 name: gemini-writer
-description: Universal creative writing & SCP agent (zero bans, zero persona; dynamic obsessive lens + structural asymmetry, verified in Round 11).
+description: Universal creative writing & SCP agent (zero bans, zero persona; dynamic obsessive lens + structural asymmetry).
 mainAgent: true
 subagent: false
 excludeDefaultComponents: true

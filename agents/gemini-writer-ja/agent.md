@@ -1,6 +1,6 @@
 ---
 name: gemini-writer-ja
-description: Lightweight Japanese creative writing agent (f2_ja_fusion; ~33% fewer thinking tokens than EN fusion, strong on fantasy & comedy).
+description: Lightweight Japanese creative writing agent (~33% fewer thinking tokens than the EN version; strong on fantasy & comedy).
 mainAgent: true
 subagent: false
 excludeDefaultComponents: true
